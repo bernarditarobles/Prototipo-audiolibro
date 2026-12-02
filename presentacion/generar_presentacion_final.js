@@ -63,7 +63,7 @@ caja(s, "Bernardita Robles", { x: M, y: 4.7, w: 6.3, h: 0.45, fontSize: 18, bold
 caja(s, "Universidad de Palermo · Proyecto de Investigación", { x: M, y: 5.15, w: 6.3, h: 0.4, fontSize: 14, color: C.accent6 });
 s.addImage({ path: img("docs/capturas_estimulo/minimo_calma.png"), x: 7.6, y: 0.8, w: 5.1, h: 2.87, objectName: "Ambientación en calma" });
 s.addImage({ path: img("docs/capturas_estimulo/minimo_terror.png"), x: 7.6, y: 3.85, w: 5.1, h: 2.87, objectName: "Ambientación en terror" });
-s.addNotes("(30 s) Buenas tardes. Mi paper se llama \"Escuchar y ver\" y trata sobre un sistema que acompaña la escucha de un audiolibro con una luz que cambia según el clima de la historia. Las dos imágenes que ven son el mismo cuento: arriba un momento tranquilo, abajo uno de terror.");
+s.addNotes("(30 s) Buenas tardes. Mi trabajo se titula Escuchar y ver, y presenta el diseño y la implementación de un sistema que acompaña la escucha de un audiolibro con una ambientación visual que responde al tono emocional de la historia. Las dos imágenes corresponden al mismo cuento: arriba, un momento de calma; abajo, uno de terror.");
 
 // ---------- 2. Agenda ----------
 s = pres.addSlide({ masterName: "CLARO" });
@@ -76,7 +76,7 @@ agenda.forEach((t, i) => {
 });
 s.addImage({ path: img("docs/capturas_estimulo/minimo_terror.png"), x: 7.1, y: 1.65, w: 5.63, h: 3.17, objectName: "Ambientación" });
 caja(s, "La mujer alta, de Pedro Antonio de Alarcón, con la ambientación del sistema", { x: 7.1, y: 4.95, w: 5.63, h: 0.5, fontSize: 13, color: C.accent3 });
-s.addNotes("(30 s) Primero les cuento el problema y qué dice la investigación. Después muestro el sistema funcionando y sus resultados, cómo propongo evaluarlo con personas, y cierro con la conclusión y hacia dónde puede ir.");
+s.addNotes("(30 s) La presentación se organiza en seis partes: el problema que motiva el trabajo, los antecedentes en la investigación, el diseño del sistema, los resultados de la prueba de concepto, el experimento que se propone para evaluarlo y, por último, la conclusión y el trabajo futuro.");
 
 // ---------- 3. El problema ----------
 s = pres.addSlide({ masterName: "OSCURO" });
@@ -90,7 +90,7 @@ s.addImage({ path: img("docs/capturas_estimulo/minimo_calma.png"), x: 6.0, y: 1.
 s.addImage({ path: img("docs/capturas_estimulo/minimo_terror.png"), x: 9.45, y: 1.9, w: 3.25, h: 1.83, objectName: "Terror" });
 caja(s, "Con ambientación: la luz acompaña el clima de cada momento", { x: 6.0, y: 3.85, w: 6.7, h: 0.5, fontSize: 16, color: C.accent6 });
 caja(s, "¿Una luz que acompaña la historia suma a la escucha, o distrae?", { x: 6.0, y: 4.65, w: 6.7, h: 1.4, fontSize: 26, bold: true, color: C.background1 });
-s.addNotes("(1 min) Yo escucho muchos audiolibros, y cuando escucho sola en mi departamento lo único que tengo enfrente es la portada fija del libro. Entonces me pregunté: ¿y si la pantalla acompañara lo que está pasando en la historia? Pero ahí aparece la pregunta de fondo de mi trabajo: ¿eso suma a la escucha o distrae? Hasta donde pude relevar, las aplicaciones de audiolibros no ofrecen nada parecido.");
+s.addNotes("(1 min) Los audiolibros son cada vez más populares, pero la experiencia que ofrecen es puramente auditiva: mientras se escucha, en el mejor de los casos, solo se tiene frente a sí la portada fija del libro. Como oyente frecuente de audiolibros, me pregunté si una ambientación visual que acompañe lo que ocurre en la historia podría enriquecer esa experiencia. La pregunta de fondo del trabajo es si un estímulo de este tipo suma a la escucha o distrae de ella. Hasta donde se pudo relevar, las aplicaciones de audiolibros actuales no ofrecen nada similar.");
 
 // ---------- 4. Qué dice la investigación ----------
 s = pres.addSlide({ masterName: "CLARO" });
@@ -124,7 +124,7 @@ caja(s, "Diseñé y construí un sistema que acompaña la escucha de un audiolib
 });
 s.addImage({ path: img("docs/capturas_estimulo/minimo_calma.png"), x: 8.3, y: 1.8, w: 4.43, h: 2.49, objectName: "Calma" });
 s.addImage({ path: img("docs/capturas_estimulo/minimo_terror.png"), x: 8.3, y: 4.45, w: 4.43, h: 2.49, objectName: "Terror" });
-s.addNotes("(45 s) Entonces, lo que hice en este trabajo es diseñar y construir un sistema que acompaña la escucha de un audiolibro con una luz que sigue el clima de la historia, y proponer un experimento para medir si eso suma o distrae. La prueba de concepto está hecha y verificada; el experimento queda propuesto.");
+s.addNotes("(45 s) El objetivo del trabajo es doble. En primer lugar, diseñar e implementar una prueba de concepto de un sistema que genera una ambientación visual sincronizada con la narración de un audiolibro. En segundo lugar, proponer un diseño experimental para evaluar si esa ambientación suma a la escucha o distrae de ella. La prueba de concepto está implementada y verificada; el experimento queda propuesto.");
 
 // ---------- 6. Cinco reglas ----------
 s = pres.addSlide({ masterName: "CLARO" });
@@ -147,7 +147,7 @@ reglas.forEach(([ic, t, d, r], i) => {
 });
 caja(s, "Derivadas de la Teoría de la Codificación Dual, la Teoría Cognitiva del Aprendizaje Multimedia, el transporte narrativo y los ambient displays.",
   { x: M, y: 5.95, w: W - 2 * M, h: 0.5, fontSize: 13, italic: true, color: C.accent3 });
-s.addNotes("(1 min) De esa investigación saqué cinco reglas para que la ambientación acompañe sin competir. Que no haya que hacer nada con ella, para que no se convierta en una tarea. Que cambie lento, para que quede en segundo plano. Que no muestre personas ni escenas, para no reemplazar lo que cada uno imagina. Que siga lo que pasa en la historia, para no ser algo ajeno. Y que use colores moderados. Todo el sistema está diseñado a partir de estas reglas.");
+s.addNotes("(1 min) A partir de los antecedentes se definieron cinco requisitos para que el estímulo acompañe la escucha sin competir con ella. Primero, que no exija interacción, para que no se convierta en una tarea. Segundo, que sus cambios sean lentos y sutiles, para que se procesen en segundo plano. Tercero, que no sea figurativo, es decir, que no muestre personas, objetos ni escenas, para no reemplazar lo que imagina el oyente. Cuarto, que sea coherente con la narración, para no constituir un elemento ajeno al relato. Y quinto, que use una saturación y un brillo moderados, para no sobreexcitar a quien escucha. Todas las decisiones de diseño del sistema se derivan de estos cinco requisitos.");
 
 // ---------- 7. Cómo funciona ----------
 s = pres.addSlide({ masterName: "CLARO" });
@@ -172,7 +172,7 @@ s.addImage({ path: img("docs/capturas_estimulo/minimo_calma.png"), x: M, y: 5.15
 s.addImage({ path: img("docs/capturas_estimulo/minimo_terror.png"), x: M + 2.8, y: 5.15, w: 2.6, h: 1.46, objectName: "Terror" });
 caja(s, [{ text: "Sin imágenes de la historia, a propósito: ", options: { bold: true } }, { text: "cada uno imagina las escenas. La pantalla solo muestra luz y, en una esquina, la portada del libro." }],
   { x: M + 5.75, y: 5.35, w: 6.35, h: 1.2, fontSize: 16 });
-s.addNotes("(1 min 30 s) El sistema funciona en dos etapas. La primera se hace una sola vez por libro: Whisper pasa el audio a texto y marca en qué segundo empieza cada frase; las frases se agrupan en fragmentos de al menos 20 segundos, y un modelo de lenguaje, Claude, le da a cada fragmento dos valores: qué tan agradable es y qué tan intenso. La segunda etapa es mientras escuchás: el reproductor convierte esos valores en color en tiempo real. Y no muestra imágenes de la historia, a propósito, para que cada uno imagine las escenas.");
+s.addNotes("(1 min 30 s) El sistema funciona en dos etapas. La primera es el preprocesamiento, que se ejecuta una sola vez por libro. Whisper, un modelo de reconocimiento de habla, transcribe el audio y registra el segundo en que empieza y termina cada frase. Luego, las frases se agrupan en fragmentos de al menos 20 segundos, y un modelo de lenguaje, Claude Opus 5.5, asigna a cada fragmento dos valores del modelo circumplejo del afecto: la valencia, que indica qué tan agradable es la escena, y la activación, que indica qué tan intensa es. La segunda etapa es la reproducción: durante la escucha, un reproductor web traduce esos valores a color en tiempo real, unas 60 veces por segundo. El sistema no muestra imágenes de la historia, de acuerdo con el requisito de que el estímulo no sea figurativo.");
 
 // ---------- 8. De la emoción al color ----------
 s = pres.addSlide({ masterName: "CLARO" });
@@ -217,7 +217,7 @@ s = pres.addSlide({ masterName: "OSCURO" });
 s.addText("Demo", { placeholder: "title" });
 s.addImage({ path: img("docs/capturas/demo_llamativo_terror.png"), x: 2.4, y: 1.55, w: 8.53, h: 4.8, objectName: "Sistema funcionando" });
 caja(s, "La mujer alta, de Pedro Antonio de Alarcón · 36 minutos · LibriVox", { x: 2.4, y: 6.5, w: 8.53, h: 0.4, fontSize: 14, color: C.accent6, align: "center" });
-s.addNotes("(1 min 30 s) Tener el reproductor ya abierto y cargado antes de empezar (perfil Llamativo, modo Demostración). Comenzar. Saltar a 13:34: aparece la mujer alta, la luz pasa a rojo y la etiqueta dice Tensión. Saltar a 0:50: la calma, luz ámbar. Recargar, elegir Mínimo y repetir el salto. Si algo falla, no perder tiempo: esta captura muestra lo mismo.");
+s.addNotes("(1 min 30 s) A continuación se muestra el sistema en funcionamiento con La mujer alta, en el perfil llamativo y en modo demostración, que agrega una etiqueta con el clima de cada momento. [Presionar Comenzar y saltar a 13:34.] En este punto aparece por primera vez la mujer alta: la luz pasa a rojo y la etiqueta indica tensión. [Saltar a 0:50.] Este es el comienzo del relato, la conversación entre amigos: la luz es ámbar y la etiqueta indica calma. [Si hay tiempo, recargar, elegir el perfil mínimo y repetir el salto.] Este es el perfil que se propone para el uso real: los mismos cambios, pero más lentos y con colores más moderados. [Si algo falla, continuar con esta captura.]");
 
 // ---------- 11. Resultados ----------
 s = pres.addSlide({ masterName: "CLARO" });
@@ -232,7 +232,7 @@ caja(s, "Imperceptible: cada transición dura varios segundos.", { x: M, y: 5.2,
 caja(s, "Medido reproduciendo el cuento completo con el perfil mínimo, en un navegador sin pantalla física.", { x: M, y: 5.7, w: 5.7, h: 0.8, fontSize: 13, italic: true, color: C.accent3 });
 s.addImage({ path: img("paper/figuras/verificacion.png"), x: 6.85, y: 1.55, w: 5.88, h: 4.03, objectName: "Figura 3: verificación técnica" });
 caja(s, "Fig. 3 del paper: demora de cada cambio y cuadros por segundo", { x: 6.85, y: 5.7, w: 5.88, h: 0.4, fontSize: 12, italic: true, color: C.accent6 });
-s.addNotes("(1 min) Estos son los resultados de la verificación técnica. Reproduje el cuento completo y medí dos cosas. La primera, la sincronización: el color cambió en promedio 11,8 milésimas de segundo después de cada escena, y como máximo 20. Es imperceptible, porque además cada transición dura varios segundos. La segunda, la fluidez: la animación se mantuvo en 60 cuadros por segundo durante los 36 minutos, sin degradarse. Lo medí en un navegador sin pantalla, así que hay que repetirlo en el equipo del experimento.");
+s.addNotes("(1 min) La verificación técnica consistió en reproducir el cuento completo con el perfil mínimo y registrar dos aspectos. El primero es la sincronización: en los 100 cambios de fragmento, el color cambió en promedio 11,8 milisegundos después del inicio de cada escena, y como máximo 20,2. Es una demora imperceptible, sobre todo porque cada transición dura varios segundos. El segundo es la fluidez: la animación se mantuvo en 60 cuadros por segundo durante los 36 minutos, sin degradarse con el tiempo. Como la medición se realizó en un navegador sin pantalla física, debe repetirse en el equipo del experimento.");
 
 // ---------- 12. Cómo se evaluaría ----------
 s = pres.addSlide({ masterName: "CLARO" });
@@ -252,7 +252,7 @@ caja(s, "Tres grupos: cada persona escucha el cuento completo en una sola condic
 });
 caja(s, "Se espera que el efecto suave no empeore la comprensión ni canse más la vista, y que el intenso sí. Experimento propuesto, todavía no realizado.",
   { x: M, y: 6.35, w: W - 2 * M, h: 0.5, fontSize: 13, italic: true, color: C.accent3 });
-s.addNotes("(1 min) Para saber si suma o distrae hace falta probarlo con personas. Propongo tres grupos: uno escucha sin efecto, con la portada fija; otro con el efecto suave que diseñé, y otro con uno intenso, que sirve para comparar. Cada persona escucha el cuento completo una sola vez, y se mide cuánto entendió, qué tan inmersa estuvo en la historia y cuánto se le cansó la vista. Lo que espero es que el suave no empeore la comprensión ni canse más, y que el intenso sí. Este experimento queda propuesto, no lo hice todavía.");
+s.addNotes("(1 min) Para responder si la ambientación suma o distrae, se propone un experimento entre sujetos con tres condiciones: un grupo de control, que escucha con la portada fija; un grupo con el perfil mínimo, que es el que se propone, y un grupo con el perfil llamativo, que sirve como condición de contraste. Cada participante escucha el cuento completo en una sola condición, y se miden tres variables: la comprensión, con un test de opción múltiple; la inmersión, con la escala breve de transporte narrativo, y la fatiga visual, con un cuestionario antes y después de la sesión. Se espera que el perfil mínimo no empeore la comprensión ni aumente la fatiga, y que el llamativo sí lo haga. El experimento queda propuesto y todavía no se realizó.");
 
 // ---------- 13. Conclusión ----------
 s = pres.addSlide({ masterName: "OSCURO" });
@@ -268,7 +268,7 @@ caja(s, [
   { text: "Comprobar con lectores que el tono que asigna el modelo es el que perciben las personas", options: { bullet: true, breakLine: true } },
   { text: "Probar con otras obras, otros narradores y en el equipo real del experimento", options: { bullet: true } },
 ], { x: M, y: 5.35, w: W - 2 * M, h: 1.2, fontSize: 16, color: C.background1, paraSpaceAfter: 6 });
-s.addNotes("(1 min) En conclusión, la prueba de concepto funcionó: a partir del audio de un cuento completo, el sistema identificó qué se narra y con qué tono, y generó una ambientación sincronizada y fluida. El trabajo deja tres aportes: reglas de diseño para acompañar sin competir, un sistema que se puede aplicar a cualquier audiolibro y un experimento listo para hacerse. Lo que falta es comprobar con lectores que el tono que asigna el modelo es el que perciben las personas, y probarlo con otras obras y en el equipo real.");
+s.addNotes("(1 min) En conclusión, la prueba de concepto cumplió su objetivo técnico: a partir del audio de un cuento completo, el sistema identificó qué se narra en cada momento y con qué tono, y generó una ambientación sincronizada y fluida durante toda la sesión. El trabajo deja tres aportes: un conjunto de reglas de diseño para acompañar la escucha sin competir con ella, un sistema reutilizable que puede aplicarse a cualquier audiolibro y un diseño experimental listo para llevarse a cabo. Queda pendiente validar con lectores que el tono asignado por el modelo coincide con el que perciben las personas, y repetir la prueba con otras obras, otros narradores y en el equipo real del experimento.");
 
 // ---------- 14. A futuro ----------
 s = pres.addSlide({ masterName: "CLARO" });
@@ -280,7 +280,7 @@ s.addImage({ path: img("presentacion/maqueta_tv.png"), x: M, y: 1.45, w: 8.5, h:
   caja(s, [{ text: t, options: { bold: true, fontSize: 17, breakLine: true } }, { text: d, options: { fontSize: 14, color: C.accent3 } }], { x: 9.95, y, w: 2.8, h: 1.45, paraSpaceAfter: 4 });
 });
 caja(s, "Maqueta ilustrativa, no implementada.", { x: M, y: 6.8, w: 8.5, h: 0.35, fontSize: 11, italic: true, color: C.accent6 });
-s.addNotes("(45 s) A futuro, esto podría ser una app de audiolibros: desde el celular elegís el libro y la ambientación se ve en la tele, como la luz de la habitación mientras escuchás. Como el análisis se hace una sola vez por libro, alcanza con tener un catálogo ya analizado, y podría integrarse en plataformas que ya existen. Esto es una maqueta, no está programado.");
+s.addNotes("(45 s) Como trabajo futuro, el sistema podría integrarse en una aplicación de audiolibros: el usuario elige el libro desde el celular y la ambientación se muestra en el televisor. Como el análisis se realiza una sola vez por obra, la aplicación podría ofrecer un catálogo ya procesado e integrarse en plataformas de audiolibros existentes. La imagen es una maqueta ilustrativa y no está implementada.");
 
 // ---------- 15. Gracias ----------
 s = pres.addSlide({ masterName: "PORTADA" });
@@ -288,7 +288,7 @@ s.addText("¡Gracias!", { placeholder: "title" });
 caja(s, "¿Preguntas?", { x: M, y: 3.2, w: 6, h: 0.8, fontSize: 28, color: C.accent1 });
 caja(s, "Bernardita Robles · Escuchar y ver", { x: M, y: 4.2, w: 6, h: 0.5, fontSize: 16, color: C.accent6 });
 s.addImage({ path: img("docs/capturas_estimulo/minimo_calma.png"), x: 7.6, y: 2.0, w: 5.1, h: 2.87, objectName: "Calma" });
-s.addNotes("Gracias. Quedo atenta a sus preguntas.");
+s.addNotes("Muchas gracias. Quedo a disposición para responder sus preguntas.");
 
 (async () => {
   await pres.writeFile({ fileName: SALIDA });
