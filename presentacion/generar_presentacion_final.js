@@ -197,7 +197,7 @@ const filas = [[
 s.addTable(filas, { x: 6.9, y: 1.65, w: 5.83, colW: [2.5, 1.15, 1.08, 1.1], rowH: 0.62, fontSize: 15, color: C.text1, border: { type: "solid", pt: 1, color: HEX.lt2 }, objectName: "Ejemplos de anotación" });
 caja(s, "Ejemplos reales de La mujer alta (Cuadro I del paper). Agradable va de −1 a 1; intenso, de 0 a 1.", { x: 6.9, y: 4.95, w: 5.83, h: 0.7, fontSize: 13, italic: true, color: C.accent3 });
 caja(s, "La intensidad mueve la saturación y el brillo porque son lo que más cambia la emoción de un color; el tono pesa poco [14].", { x: M, y: 6.0, w: W - 2 * M, h: 0.6, fontSize: 14, color: C.accent3 });
-s.addNotes("(1 min) ¿Cómo se pasa de la emoción al color? Qué tan agradable es la escena cambia el tono: lo agradable se ve ámbar y lo desagradable, rojo. Qué tan intensa es cambia cuán vivo y brillante es el color. A la derecha hay ejemplos reales del cuento: la charla tranquila del principio da un ámbar suave, y los encuentros con la mujer alta, el rojo más vivo de toda la obra. La intensidad controla el brillo porque, según Wilms y Oberfeld, es lo que más cambia la emoción de un color.");
+s.addNotes("(1 min) Ahora, ¿cómo decide el sistema qué color mostrar? A cada parte del cuento le hace dos preguntas. La primera: ¿es una escena linda o fea? Si es linda, la luz es ámbar, como la de una vela. Si es fea, la luz es roja. Es la barra de arriba. La segunda: ¿es una escena tranquila o intensa? Si es tranquila, el color es suave y apagado. Si es intensa, el color es más fuerte y más brillante. Es la barra de abajo. En la tabla de la derecha hay ejemplos del cuento: cuando los amigos charlan tranquilos en el monte, la luz es un ámbar suave; cuando aparece la mujer alta, la luz es un rojo fuerte.");
 
 // ---------- 9. La mujer alta ----------
 s = pres.addSlide({ masterName: "CLARO" });
@@ -210,7 +210,7 @@ s.addImage({ path: img("paper/figuras/anotacion.png"), x: M, y: 1.5, w: 7.6, h: 
 });
 caja(s, "Los picos de intensidad coinciden con los encuentros con la mujer alta.", { x: 8.75, y: 5.75, w: 4.0, h: 0.8, fontSize: 16, bold: true, color: C.accent2 });
 caja(s, "Fig. 1 del paper", { x: M, y: 6.75, w: 7.6, h: 0.3, fontSize: 11, italic: true, color: C.accent6 });
-s.addNotes("(1 min) Lo apliqué a La mujer alta, un cuento de terror de Alarcón: 36 minutos, de LibriVox, con un solo narrador. El sistema lo dividió en 100 fragmentos. Arriba ven qué tan agradable es cada uno y abajo qué tan intenso. El cuento arranca tranquilo, con los amigos charlando en el monte, y se vuelve más oscuro e intenso, con picos justo en los encuentros con la mujer alta y en el cementerio.");
+s.addNotes("(1 min) Lo probé con un cuento de terror, La mujer alta, de Alarcón, que dura 36 minutos. El sistema lo dividió en 100 partes y a cada una le dio sus dos valores. Este gráfico es el cuento de principio a fin, minuto a minuto. La línea de arriba muestra si la escena es linda o fea: cuando baja, la escena es más fea. La de abajo muestra si es tranquila o intensa: cuando sube, la escena es más intensa. Fíjense que el cuento empieza tranquilo, con los amigos charlando, y después se pone más oscuro. Y las subidas más altas de abajo caen justo cuando aparece la mujer alta y en el cementerio. O sea, el sistema sigue lo que va pasando en la historia.");
 
 // ---------- 10. Demo ----------
 s = pres.addSlide({ masterName: "OSCURO" });
